@@ -1,0 +1,81 @@
+.main-container {
+  position: fixed;
+  inset: 0;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.content-container {
+  background-color: #eee;
+  padding: 20px;
+  display: flex;
+  border-radius: 8px;
+  min-width: 300px;
+  flex-direction: column;
+  position: relative;
+  height: 30vh;
+  justify-content: space-between;
+}
+
+.modal-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-name {
+  margin: 10px 0;
+}
+
+.status, .task-name {
+padding: 10px;
+}
+
+.save-btn {
+  background-color: #049be5;
+  color: #fff;
+}
+
+
+.btn-container {
+  text-align: right;
+}
+
+.taskList {
+  position: relative;
+  width: 100%;
+}
+
+.drag {
+  user-select: none;
+}
+
+
+.taskBar {
+    background-color: #049be5;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px 0;
+    position: relative;
+  margin: 4px 0;
+}
+
+.daysList {
+  border: 1px solid;
+  height: 18vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  position: relative;
+  min-height: 80px;
+}
+
+.currentDate {
+  padding: 10px;
+  border-radius: 50%;
+}
